@@ -12,9 +12,9 @@ The goal was to train a supervised document classifier that predicts the mental 
 
 Built for my university text mining assignment, following the CRISP-DM framework.
 
-The parameters defined here may not be the absolute best so feel free to experiment, especially on the learning rate. I was unable to exhaustively test all combinations of parameters due to hardware limitations. If you want to run this on Google Colab you might need to use the High-RAM option.
+The parameters defined here may not be the absolute best so feel free to experiment, especially on the learning rate. I was unable to exhaustively test all combinations of max depth and learning rates due to hardware limitations. If you want to run this on Google Colab you might need to use the High-RAM option.
 
-## Results
+## Final mode test results summary
 
 | Metric | Result |
 | --- | --- |
@@ -22,6 +22,14 @@ The parameters defined here may not be the absolute best so feel free to experim
 | "Normal" class precision / recall | 88.7% / 90.9% |
 | "Suicidal" class recall | 66.2% |
 | Best parameters (3-fold CV) | max depth 11, learning rate 0.3 (mlogloss 0.772) |
+
+### Training confusion matrix (normalised)
+![cm 1](assets/image-1.png)
+Each row in the matrix sums up to 100%
+
+### Testing confusion matrix (normalised)
+![cm 2](assets/image-2.png)
+Each row in the matrix sums up to 100%
 
 **Key takeaways**
 - The model separates "Normal" statements from statements showing mental health concerns reasonably well.
@@ -43,11 +51,12 @@ The parameters defined here may not be the absolute best so feel free to experim
 | File | Description |
 | --- | --- |
 | `Combined Data.csv` | The original Kaggle dataset, included in this repo for convenience. |
-| `myAbbreviations.csv` | A custom abbreviation and contraction dictionary I built for text cleaning (for example, expanding slang and short forms). |
+| `myAbbreviations.csv` | A custom abbreviation and contraction dictionary I built for text cleaning (for example, expanding slang and short forms, feel free to add more as you see fit). |
 
 The dataset belongs to its original author and is subject to the license and terms on its Kaggle page. It is included here for reproducibility only.
 
 ## Methodology
+![flowchart](assets/image.png)
 
 1. **Data cleaning:** Removed rows with missing text.
 2. **Partitioning:** Used an 80/20 train-test split, stratified by class (42,148 train / 10,533 test).
@@ -89,4 +98,4 @@ Released under the [MIT License](LICENSE). The dataset has its own license and t
 
 ## Author
 
-Tan Wei Chin: TODO (add GitHub / LinkedIn link)
+Tan Wei Chin: [GitHub](https://github.com/hippocampusb) | [LinkedIn](www.linkedin.com/in/tan-wei-chin-5951341bb)
