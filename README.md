@@ -110,4 +110,4 @@ Released under the [MIT License](LICENSE). The dataset has its own license and t
 
 ## Author
 
-Tan Wei Chin: [GitHub](https://github.com/hippocampusb) | [LinkedIn](www.linkedin.com/in/tan-wei-chin-5951341bb)
+Tan Wei Chin: [GitHub](https://github.com/hippocampusb) | [LinkedIn](https://www.linkedin.com/in/tan-wei-chin-5951341bb)
